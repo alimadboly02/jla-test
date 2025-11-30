@@ -1,0 +1,122 @@
+
+      /* Custom logo size styling */
+      .main-header .logo-box .logo img,
+      .sticky-header .logo-box .logo img {
+        max-width: 160px;
+        max-height: 50px;
+        width: auto;
+        height: auto;
+        object-fit: contain;
+      }
+
+      .mobile-menu .nav-logo img {
+        max-width: 120px;
+        max-height: 30px;
+        width: auto;
+        height: auto;
+        object-fit: contain;
+      }
+
+      @media (max-width: 767px) {
+        .main-header .logo-box .logo img,
+        .sticky-header .logo-box .logo img {
+          max-width: 110px;
+          max-height: 30px;
+          color: aqua;
+        }
+      }
+
+      /* Logo text styling */
+      .logo-box {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .logo-box .logo {
+        margin: 0;
+        flex-shrink: 0;
+      }
+
+      .logo-box .logo-text {
+        font-size: 16px;
+        font-weight: 600;
+        color: #333;
+        white-space: nowrap;
+        line-height: 1.4;
+        margin: 0;
+        vertical-align: middle;
+      }
+
+      .mobile-menu .nav-logo {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .mobile-menu .logo-text {
+        font-size: 14px;
+        font-weight: 600;
+        color: #333;
+        text-align: center;
+        padding: 0 10px;
+      }
+
+      @media (max-width: 991px) {
+        .logo-box .logo-text {
+          font-size: 14px;
+        }
+      }
+
+      /* Banner RTL styling - Text starts from right */
+      .banner-section .auto-container {
+        direction: rtl;
+      }
+
+      .banner-section .content-box {
+        direction: rtl;
+        text-align: right;
+        margin-right: 0;
+        margin-left: auto;
+        max-width: 100%;
+      }
+
+      .banner-section .content-box h6 {
+        text-align: right;
+        direction: rtl;
+      }
+
+      .banner-section .content-box h6 i {
+        margin-left: 5px;
+        margin-right: 0;
+      }
+
+      .banner-section .content-box h1 {
+        text-align: right;
+        direction: rtl;
+      }
+
+      .banner-section .content-box p {
+        text-align: right;
+        direction: rtl;
+      }
+
+      .banner-section .content-box .btn-box {
+        text-align: right;
+        direction: rtl;
+        margin-right: 0;
+        margin-left: auto;
+      }
+      .team-img{
+        width: 16.875rem;
+        height: 16.875rem;
+      }
+
+      @media (max-width: 767px) {
+        .banner-section .content-box {
+          text-align: right;
+          direction: rtl;
+        }
+      }
+    

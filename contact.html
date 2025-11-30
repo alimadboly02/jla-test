@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+
+<title>اتصل بنا - النقابة اللوجستية الأردنية</title>
+
+<!-- Fav Icon -->
+<link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+
+<!-- Google Fonts - Arabic Support -->
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- Stylesheets -->
+<link href="assets/css/font-awesome-all.css" rel="stylesheet">
+<link href="assets/css/flaticon.css" rel="stylesheet">
+<link href="assets/css/owl.css" rel="stylesheet">
+<link href="assets/css/bootstrap.css" rel="stylesheet">
+<link href="assets/css/jquery.fancybox.min.css" rel="stylesheet">
+<link href="assets/css/animate.css" rel="stylesheet">
+<link href="assets/css/nice-select.css" rel="stylesheet">
+<link href="assets/css/jquery-ui.css" rel="stylesheet">
+<link href="assets/css/timePicker.css" rel="stylesheet">
+<link href="assets/css/color.css" rel="stylesheet">
+<link href="assets/css/rtl.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+<link href="assets/css/responsive.css" rel="stylesheet">
+
+<style>
+/* RTL Base Styles */
+* {
+    direction: rtl;
+}
+
+body {
+    font-family: 'Cairo', 'Tajawal', 'Segoe UI', Arial, sans-serif;
+    direction: rtl;
+    text-align: right;
+}
+
+/* Fix Bootstrap RTL */
+.pull-right {
+    float: left !important;
+}
+
+.pull-left {
+    float: right !important;
+}
+
+/* Custom logo size styling */
+.main-header .logo-box .logo img,
+.sticky-header .logo-box .logo img {
+    max-width: 200px;
+    max-height: 80px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.mobile-menu .nav-logo img {
+    max-width: 180px;
+    max-height: 70px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Logo text styling */
+.logo-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-direction: row-reverse;
+}
+
+.logo-box .logo {
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.logo-box .logo-text {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    white-space: nowrap;
+    line-height: 1.4;
+    margin: 0;
+    direction: rtl;
+    text-align: right;
+}
+
+.mobile-menu .nav-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.mobile-menu .logo-text {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    text-align: center;
+    padding: 0 10px;
+    direction: rtl;
+}
+
+/* Navigation RTL */
+.navigation {
+    direction: rtl;
+}
+
+.navigation li {
+    float: right;
+}
+
+.navigation li a {
+    direction: rtl;
+    text-align: right;
+}
+
+/* Form elements RTL */
+input, textarea, select {
+    direction: rtl;
+    text-align: right;
+}
+
+input::placeholder,
+textarea::placeholder {
+    direction: rtl;
+    text-align: right;
+}
+
+/* Text alignment */
+.centred, .text-center {
+    text-align: center !important;
+}
+
+.text-right {
+    text-align: right !important;
+}
+
+/* Lists RTL */
+ul, ol {
+    padding-right: 0;
+    padding-left: 0;
+    list-style-position: inside;
+    direction: rtl;
+}
+
+.info, .info ul {
+    direction: rtl;
+    text-align: right;
+}
+
+/* Social links */
+.social-box ul,
+.social-links ul,
+.social-style-one {
+    display: flex;
+    gap: 10px;
+    direction: rtl;
+}
+
+/* Footer RTL */
+.footer-bottom .copyright {
+    float: right !important;
+    text-align: right;
+}
+
+.footer-bottom .footer-nav {
+    float: left !important;
+}
+
+.footer-nav li {
+    float: right;
+    margin-left: 20px;
+    margin-right: 0;
+}
+
+/* Breadcrumb RTL */
+.bread-crumb {
+    direction: rtl;
+}
+
+.bread-crumb li {
+    float: right;
+}
+
+/* Icons for RTL */
+.flaticon-right-arrow::before {
+    transform: scaleX(-1);
+    display: inline-block;
+}
+
+/* Contact info RTL */
+.contact-info ul,
+.widget-content ul {
+    direction: rtl;
+    text-align: right;
+}
+
+/* Clearfix */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+@media (max-width: 991px) {
+    .logo-box .logo-text {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 767px) {
+    .main-header .logo-box .logo img,
+    .sticky-header .logo-box .logo img {
+        max-width: 150px;
+        max-height: 60px;
+    }
+    
+    .pull-left,
+    .pull-right {
+        float: none !important;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+    <div class="boxed_wrapper rtl">
+
+        <!-- preloader -->
+        <div class="loader-wrap">
+            <div class="preloader">
+                <div class="preloader-close">إغلاق التحميل</div>
+                <div id="handle-preloader" class="handle-preloader">
+                    <div class="animation-preloader">
+                        <div class="spinner"></div>
+                        <div class="txt-loading">
+                            <span data-text-preloader="ت" class="letters-loading">ت</span>
+                            <span data-text-preloader="ح" class="letters-loading">ح</span>
+                            <span data-text-preloader="م" class="letters-loading">م</span>
+                            <span data-text-preloader="ي" class="letters-loading">ي</span>
+                            <span data-text-preloader="ل" class="letters-loading">ل</span>
+                        </div>
+                    </div>  
+                </div>
+            </div>
+        </div>
+        <!-- preloader end -->
+
+        <!-- search-popup -->
+        <div id="search-popup" class="search-popup">
+            <div class="close-search"><span>إغلاق</span></div>
+            <div class="popup-inner">
+                <div class="overlay-layer"></div>
+                <div class="search-form">
+                    <form method="post" action="index-rtl.html">
+                        <div class="form-group">
+                            <fieldset>
+                                <input type="search" class="form-control" name="search-input" value="" placeholder="ابحث هنا" required>
+                                <input type="submit" value="ابحث الآن!" class="theme-btn style-four">
+                            </fieldset>
+                        </div>
+                    </form>
+                    <h3>كلمات البحث الأخيرة</h3>
+                    <ul class="recent-searches">
+                        <li><a href="index-rtl.html">المالية</a></li>
+                        <li><a href="index-rtl.html">فكرة</a></li>
+                        <li><a href="index-rtl.html">خدمة</a></li>
+                        <li><a href="index-rtl.html">نمو</a></li>
+                        <li><a href="index-rtl.html">خطة</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-- search-popup end -->
+
+        <!-- main header -->
+        <header class="main-header style-one">
+            <div class="header-lower">
+                <div class="auto-container">
+                    <div class="outer-box clearfix">
+                        <div class="logo-box pull-left">
+                            <figure class="logo"><a href="index-rtl.html"><img src="assets/images/jordanian-logistics-association-logo.png" alt="النقابة اللوجستية الأردنية"></a></figure>
+                            <span class="logo-text">النقابة اللوجستية الأردنية</span>
+                        </div>
+                        <div class="menu-area clearfix pull-right">
+                            <div class="mobile-nav-toggler">
+                                <i class="icon-bar"></i>
+                                <i class="icon-bar"></i>
+                                <i class="icon-bar"></i>
+                            </div>
+                            <nav class="main-menu navbar-expand-md navbar-light">
+                                <div class="collapse navbar-collapse show clearfix" id="navbarSupportedContent">
+                                    <ul class="navigation clearfix">
+                                        <li class="dropdown"><a href="index-rtl.html">الرئيسية</a></li>
+                                        <li class="dropdown"><a href="index-rtl.html">النقابة</a></li> 
+                                        <li class="dropdown"><a href="index-rtl.html">الأقسام</a></li>
+                                        <li class="dropdown"><a href="index-rtl.html">الدورات</a></li>  
+                                        <li class="dropdown"><a href="index-rtl.html">الأخبار</a></li> 
+                                        <li class="current"><a href="contact.html">اتصل بنا</a></li>   
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="menu-right-content clearfix">
+                                <div class="language-box">
+                                    <span class="text"><i class="flaticon-world"></i>عربي</span>
+                                    <ul class="language-list clearfix">
+                                        <li><a href="index-rtl.html">عربي</a></li>
+                                        <li><a href="index.html">Eng</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- sticky Header -->
+            <div class="sticky-header">
+                <div class="auto-container">
+                    <div class="outer-box clearfix">
+                        <div class="logo-box pull-left">
+                            <figure class="logo"><a href="index-rtl.html"><img src="assets/images/jordanian-logistics-association-logo.png" alt="النقابة اللوجستية الأردنية"></a></figure>
+                            <span class="logo-text">النقابة اللوجستية الأردنية</span>
+                        </div>
+                        <div class="menu-area clearfix pull-right">
+                            <nav class="main-menu clearfix">
+                                <!--Keep This Empty / Menu will come through Javascript-->
+                            </nav>
+                            <div class="menu-right-content clearfix">
+                                <div class="language-box">
+                                    <span class="text"><i class="flaticon-world"></i>عربي</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- main-header end -->
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu">
+            <div class="menu-backdrop"></div>
+            <div class="close-btn"><i class="fas fa-times"></i></div>
+            
+            <nav class="menu-box">
+                <div class="nav-logo">
+                    <a href="index-rtl.html"><img src="assets/images/jordanian-logistics-association-logo.png" alt="النقابة اللوجستية الأردنية"></a>
+                    <div class="logo-text">النقابة اللوجستية الأردنية</div>
+                </div>
+                <div class="menu-outer"><!--Here Menu Will Come Automatically Via Javascript--></div>
+                <div class="contact-info">
+                    <h4>معلومات الاتصال</h4>
+                    <ul>
+                        <li>عمان، الأردن</li>
+                        <li><a href="tel:+96261234567">+962 6 1234567</a></li>
+                        <li><a href="mailto:info@example.com">info@example.com</a></li>
+                    </ul>
+                </div>
+                <div class="social-links">
+                    <ul class="clearfix">
+                        <li><a href="index-rtl.html"><span class="fab fa-twitter"></span></a></li>
+                        <li><a href="index-rtl.html"><span class="fab fa-facebook-square"></span></a></li>
+                        <li><a href="index-rtl.html"><span class="fab fa-instagram"></span></a></li>
+                        <li><a href="index-rtl.html"><span class="fab fa-youtube"></span></a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+        <!-- End Mobile Menu -->
+
+        <!-- Page Title -->
+        <section class="page-title" style="background-image: url(assets/images/background/page-title.jpg);">
+            <div class="auto-container">
+                <div class="content-box">
+                    <div class="title centred">
+                        <h1>اتصل بنا</h1>
+                    </div>
+                    <ul class="bread-crumb clearfix">
+                        <li><a href="index-rtl.html">الرئيسية</a></li>
+                        <li>اتصل بنا</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <!-- End Page Title -->
+
+        <!-- contact-information -->
+        <section class="contact-information">
+            <div class="auto-container">
+                <div class="row clearfix">
+                    <div class="col-lg-4 col-md-6 col-sm-12 content-column">
+                        <div class="content_block_12">
+                            <div class="content-box">
+                                <div class="sec-title">
+                                    <h6><i class="flaticon-star"></i><span>تواصل معنا</span></h6>
+                                    <h2>ابحث عن معلومات الاتصال</h2>
+                                    <div class="title-shape"></div>
+                                </div>
+                                <div class="text">
+                                    <p>نفهم أنه من المهم لك الوصول إلى خدماتنا في الوقت المناسب.</p>
+                                    <h4><i class="flaticon-map-1"></i>عنوان النقابة البريدي</h4>
+                                    <p>عمان، الأردن</p>
+                                    <a href="contact.html">احصل على الاتجاهات<i class="flaticon-right-arrow"></i></a>
+                                </div>
+                                <div class="social-box">
+                                    <h4>وسائل التواصل الاجتماعي</h4>
+                                    <ul class="social-style-one clearfix">
+                                        <li><a href="contact.html"><i class="fab fa-facebook-f"></i></a></li>
+                                        <li><a href="contact.html"><i class="fab fa-twitter"></i></a></li>
+                                        <li><a href="contact.html"><i class="fab fa-instagram"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12 image-column">
+                        <figure class="image-box"><img src="assets/images/resource/contact-2.jpg" alt="صورة الاتصال"></figure>
+                    </div>
+                    <div class="col-lg-4 col-md-12 col-sm-12 content-column">
+                        <div class="content_block_13">
+                            <div class="content-box">
+                                <div class="single-item">
+                                    <div class="icon-box"><i class="flaticon-mail-inbox-app"></i></div>
+                                    <ul class="info clearfix">
+                                        <li>
+                                            <h5>الأعمال</h5>
+                                            <p><a href="mailto:info@example.com">info@example.com</a></p>
+                                        </li>
+                                        <li>
+                                            <h5>العامة</h5>
+                                            <p><a href="mailto:info@example.com">info@example.com</a></p>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="single-item">
+                                    <div class="icon-box"><i class="flaticon-emergency-call"></i></div>
+                                    <ul class="info clearfix">
+                                        <li>
+    <h5>الهاتف</h5>
+    <p><a href="tel:+96261234567">+٩٦٢ ٦ ١٢٣٤٥٦٧</a></p>
+</li>
+
+                                       <li>
+    <h5>الفاكس</h5>
+    <p><a href="tel:+96261234568">+٩٦٢ ٦ ١٢٣٤٥٦٨</a></p>
+</li>
+
+                                    </ul>
+                                </div>
+                                <div class="single-item">
+                                    <div class="icon-box"><i class="flaticon-clock"></i></div>
+                                    <ul class="info clearfix">
+                                        <li>
+                                            <h5>الاثنين - الجمعة</h5>
+                                            <p>9:00 صباحاً - 6:45 مساءً</p>
+                                        </li>
+                                        <li>
+                                            <h5>السبت</h5>
+                                            <p>10:30 صباحاً - 4:15 مساءً</p>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- contact-information end -->
+
+        <!-- contact-style-two -->
+        <section class="contact-style-two sec-pad">
+            <div class="auto-container">
+                <div class="form-inner">
+                    <div class="sec-title centred">
+                        <h6><i class="flaticon-star"></i><span>اتصل بنا</span><i class="flaticon-star"></i></h6>
+                        <h2>نحن هنا لمساعدتك</h2>
+                        <div class="title-shape"></div>
+                        <p>املأ هذا النموذج لإرسال استفساراتك أو شكواك إلى النقابة اللوجستية الأردنية.</p>
+                    </div>
+                    <form method="post" action="sendemail.php" id="contact-form" class="default-form"> 
+                        <div class="row clearfix">
+                            <div class="col-lg-6 col-md-6 col-sm-12 big-column">
+                                <div class="form-group">
+                                    <input type="text" name="username" placeholder="الاسم" required="">
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" name="email" placeholder="البريد الإلكتروني" required="">
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" name="subject" required="" placeholder="الموضوع">
+                                </div>
+                            </div>
+                            <div class="col-lg-6 col-md-6 col-sm-12 big-column">
+                                <div class="form-group">
+                                    <textarea name="message" placeholder="اكتب رسالتك هنا..."></textarea>
+                                </div>
+                            </div>
+                            <div class="col-lg-12 col-md-12 col-sm-12 big-column">
+                                <div class="message-btn centred">
+                                    <button class="theme-btn" type="submit" name="submit-form">إرسال الرسالة</button>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="map-inner">
+                    <div 
+                        class="google-map" 
+                        id="contact-google-map" 
+                        data-map-lat="31.9539" 
+                        data-map-lng="35.9106" 
+                        data-icon-path="assets/images/icons/map-marker.png"  
+                        data-map-title="عمان، الأردن" 
+                        data-map-zoom="12" 
+                        data-markers='{
+                            "marker-1": [31.9539, 35.9106, "<h4>مكتب النقابة</h4><p>عمان، الأردن</p>","assets/images/icons/map-marker.png"]
+                        }'>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- contact-style-two end -->
+
+        <!-- main-footer -->
+        <footer class="main-footer">
+            <div class="footer-top pt-50">
+                <div class="auto-container">
+                    <div class="top-inner">
+                        <div class="row clearfix">
+                            <div class="col-lg-3 col-md-6 col-sm-12 logo-column">
+                                <figure class="footer-logo"><a href="index-rtl.html"><img src="assets/images/footer-logo.png" alt=""></a></figure>
+                            </div>
+                            <div class="col-lg-5 col-md-6 col-sm-12 text-column">
+                                <div class="text">
+                                    <h3>الخدمات في منطقتك</h3>
+                                    <p>أدخل الرمز البريدي لعرض الخدمات والمرافق في منطقتك.</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-12 col-sm-12 form-column">
+                                <form action="index-rtl.html" method="post" class="postcode-form">
+                                    <div class="form-group">
+                                        <input type="text" name="postcode" placeholder="الرمز البريدي الخاص بك..." required="">
+                                        <button type="submit">تحقق</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="widget-section">
+                <div class="auto-container">
+                    <div class="row clearfix">
+                        <div class="col-lg-3 col-md-6 col-sm-12 footer-column">
+                            <div class="footer-widget links-widget">
+                                <div class="widget-title">
+                                    <h3>الخدمات</h3>
+                                </div>
+                                <div class="widget-content">
+                                    <ul class="links-list clearfix">
+                                        <li><a href="departments.html">جميع الأقسام</a></li>
+                                        <li><a href="police-crime.html">الشرطة والجريمة</a></li>
+                                        <li><a href="transport-traffic.html">النقل والمرور</a></li>
+                                        <li><a href="health-medical.html">الصحة والطبية</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 col-sm-12 footer-column">
+                            <div class="footer-widget links-widget">
+                                <div class="widget-title">
+                                    <h3>روابط مفيدة</h3>
+                                </div>
+                                <div class="widget-content">
+                                    <ul class="links-list clearfix">
+                                        <li><a href="index-rtl.html">الإدارة</a></li>
+                                        <li><a href="index-rtl.html">الخدمات المالية</a></li>
+                                        <li><a href="index-rtl.html">المكتبة</a></li>
+                                        <li><a href="index-rtl.html">الشرطة</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 col-sm-12 footer-column">
+                            <div class="footer-widget contact-widget">
+                                <div class="widget-title">
+                                    <h3>معلومات الاتصال</h3>
+                                </div>
+                                <div class="widget-content">
+                                    <ul class="info clearfix">
+                                        <li>
+                                            <h5>الموقع</h5>
+                                            <p>عمان، الأردن</p>
+                                        </li>
+                                        <li>
+                                            <h5>الهاتف</h5>
+                                            <p><a href="tel:+96261234567">+962 6 1234567</a></p>
+                                        </li>
+                                        <li>
+                                            <h5>البريد الإلكتروني</h5>
+                                            <p><a href="mailto:info@example.com">info@example.com</a></p>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 col-sm-12 footer-column">
+                            <div class="footer-widget register-widget">
+                                <div class="inner-box">
+                                    <div class="upper">
+                                        <div class="icon-box"><i class="flaticon-edit"></i></div>
+                                        <h4>سجل شكواك</h4>
+                                    </div>
+                                    <p>هنا يمكنك الإبلاغ عن المشاكل وتقديم الطلبات.</p>
+                                    <a href="index-rtl.html">أبلغ الآن</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="auto-container">
+                    <div class="bottom-inner clearfix">
+                        <div class="copyright pull-left">
+                            <p>&copy; 2021 بواسطة <a href="index-rtl.html">النقابة اللوجستية الأردنية</a>. جميع الحقوق محفوظة.</p>
+                        </div>
+                        <ul class="footer-nav clearfix pull-right">
+                            <li><a href="index-rtl.html">الأسئلة الشائعة</a></li>
+                            <li><a href="index-rtl.html">تحديثات كوفيد-19</a></li>
+                            <li><a href="index-rtl.html">الحكومة</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- main-footer end -->
+
+        <!-- Scroll to top -->
+        <button class="scroll-top scroll-to-target" data-target="html">
+            <span class="fas fa-angle-up"></span>
+        </button>
+    </div>
+
+    <!-- jQuery plugins -->
+    <script src="assets/js/jquery.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/owl.js"></script>
+    <script src="assets/js/wow.js"></script>
+    <script src="assets/js/validation.js"></script>
+    <script src="assets/js/jquery.fancybox.js"></script>
+    <script src="assets/js/appear.js"></script>
+    <script src="assets/js/scrollbar.js"></script>
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script src="assets/js/nav-tool.js"></script>
+    <script src="assets/js/bxslider.js"></script>
+
+    <!-- Map script -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyA-CE0deH3Jhj6GN4YvdCFZS7DpbXexzGU"></script>
+    <script src="assets/js/gmaps.js"></script>
+    <script src="assets/js/map-helper.js"></script>
+
+    <!-- Main JS -->
+    <script src="assets/js/script.js"></script>
+
+</body>
+</html>
